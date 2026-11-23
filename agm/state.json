@@ -3372,6 +3372,20 @@
     "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) META EPSI Tbk, PT"
    }
   },
+  "104260720261123190000": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-24",
+    "agm_time": "09:00:00",
+    "announcement_date": "2026-11-23",
+    "announcement_type": "CANCELLATION",
+    "meeting_type": "RUPSLB",
+    "recording_date": null,
+    "symbol": "MTPS.JK",
+    "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) META EPSI Tbk, PT"
+   }
+  },
   "104260820261020153939": {
    "attempts": 1,
    "done": true,
@@ -5622,6 +5636,20 @@
     "symbol": "INOV.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) INOCYCLE TECHNOLOGY GROUP Tbk, PT"
    }
+  },
+  "104272320261123202357": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-30",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-23",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-07",
+    "symbol": "PGJO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAHTERA BUMI RAYA Tbk, PT"
+   }
   }
  },
  "minutes": {
@@ -6388,6 +6416,14 @@
     "symbol": "BIPP.JK"
    }
   },
+  "104256520261119104858": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-19",
+    "symbol": "ASHA.JK"
+   }
+  },
   "104256620261112142501": {
    "attempts": 5,
    "done": false,
@@ -6446,12 +6482,36 @@
     "symbol": "INCO.JK"
    }
   },
+  "104259020261119142827": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-19",
+    "symbol": "MARK.JK"
+   }
+  },
+  "104259420261120103626": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-20",
+    "symbol": "MSIE.JK"
+   }
+  },
   "104259920261026105941": {
    "attempts": 2,
    "done": true,
    "meeting": {
     "agm_date": "2026-10-26",
     "symbol": "ELTY.JK"
+   }
+  },
+  "104260120261119103314": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-19",
+    "symbol": "GDYR.JK"
    }
   },
   "104260620261112104942": {
@@ -6519,5 +6579,5 @@
    }
   }
  },
- "updated_on": "2026-11-22T18:23:44"
+ "updated_on": "2026-11-23T22:33:16"
 }
