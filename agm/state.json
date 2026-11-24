@@ -5035,6 +5035,25 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) DMS PROPERTINDO Tbk, PT"
    }
   },
+  "104267620261124160649": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
+  "104267720261124160618": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "CANI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) CAPITOL NUSANTARA INDONESIA Tbk. PT"
+   }
+  },
   "104267820261109155758": {
    "attempts": 2,
    "done": true,
@@ -5063,6 +5082,34 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ASURANSI JASA TANIA Tbk, PT"
    }
   },
+  "104267820261124091008": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "ASJT.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ASURANSI JASA TANIA Tbk, PT"
+   }
+  },
+  "104267920261124154018": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "SAGE.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SAPTAUSAHA GEMILANGINDAH Tbk, PT"
+   }
+  },
   "104268020261109155257": {
    "attempts": 2,
    "done": true,
@@ -5070,6 +5117,20 @@
     "agm_date": "2026-12-16",
     "agm_time": "14:00:00",
     "announcement_date": "2026-11-09",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "CBRE.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) CAKRA BUANA RESOURCES ENERGI Tbk, PT"
+   }
+  },
+  "104268020261124091025": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-24",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-23",
@@ -5091,6 +5152,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BATULICIN NUSANTARA MARITIM Tbk, PT"
    }
   },
+  "104268120261124091031": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "BESS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BATULICIN NUSANTARA MARITIM Tbk, PT"
+   }
+  },
   "104268220261109170802": {
    "attempts": 1,
    "done": true,
@@ -5098,6 +5173,20 @@
     "agm_date": "2026-12-16",
     "agm_time": "10:00:00",
     "announcement_date": "2026-11-09",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "ADES.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) AKASHA WIRA INTERNATIONAL Tbk, PT"
+   }
+  },
+  "104268220261124091038": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-24",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-23",
@@ -5119,6 +5208,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) HUMPUSS INTERMODA TRANSPORTASI Tbk, PT"
    }
   },
+  "104268320261124091044": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-11-23",
+    "symbol": "HITS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) HUMPUSS INTERMODA TRANSPORTASI Tbk, PT"
+   }
+  },
   "104268420261109180253": {
    "attempts": 1,
    "done": true,
@@ -5126,6 +5229,20 @@
     "agm_date": "2026-12-16",
     "agm_time": "15:00:00",
     "announcement_date": "2026-11-09",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "SRTG.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SARATOGA INVESTAMA SEDAYA Tbk, PT"
+   }
+  },
+  "104268420261124091055": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "15:00:00",
+    "announcement_date": "2026-11-24",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-23",
@@ -5161,6 +5278,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) HUMPUSS INTERMODA TRANSPORTASI Tbk, PT"
    }
   },
+  "104268520261124091101": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "11:45:00",
+    "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "HITS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) HUMPUSS INTERMODA TRANSPORTASI Tbk, PT"
+   }
+  },
   "104268720261110143836": {
    "attempts": 1,
    "done": true,
@@ -5168,6 +5299,20 @@
     "agm_date": "2026-12-17",
     "agm_time": "10:00:00",
     "announcement_date": "2026-11-10",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "HELI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) JAYA TRISHINDO Tbk, PT"
+   }
+  },
+  "104268720261124181517": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-24",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-24",
@@ -5546,6 +5691,20 @@
     "agm_date": "2026-12-01",
     "agm_time": "09:00:00",
     "announcement_date": "2026-11-17",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "BMBL.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) LAVENDER BINA CENDIKIA Tbk, PT"
+   }
+  },
+  "104271420261124091108": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-01",
+    "agm_time": "09:00:00",
+    "announcement_date": "2026-11-24",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-23",
@@ -6490,12 +6649,28 @@
     "symbol": "MARK.JK"
    }
   },
+  "104259220261120095316": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-20",
+    "symbol": "ASGR.JK"
+   }
+  },
   "104259420261120103626": {
    "attempts": 2,
    "done": true,
    "meeting": {
     "agm_date": "2026-11-20",
     "symbol": "MSIE.JK"
+   }
+  },
+  "104259820261123104046": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-23",
+    "symbol": "PRDA.JK"
    }
   },
   "104259920261026105941": {
@@ -6579,5 +6754,5 @@
    }
   }
  },
- "updated_on": "2026-11-23T22:33:16"
+ "updated_on": "2026-11-24T21:05:40"
 }
