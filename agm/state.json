@@ -4923,6 +4923,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MARTINA BERTO Tbk, PT"
    }
   },
+  "104267120261125091008": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-25",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "MBTO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MARTINA BERTO Tbk, PT"
+   }
+  },
   "104267320261106152232": {
    "attempts": 1,
    "done": true,
@@ -5040,6 +5054,20 @@
    "done": false,
    "note": "could not read the PDF"
   },
+  "104267620261125091014": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-11-25",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-11-23",
+    "symbol": "CANI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) CAPITOL NUSANTARA INDONESIA Tbk. PT"
+   }
+  },
   "104267720261124160618": {
    "attempts": 1,
    "done": true,
@@ -5047,6 +5075,20 @@
     "agm_date": "2026-12-16",
     "agm_time": "13:30:00",
     "announcement_date": "2026-11-24",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-23",
+    "symbol": "CANI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) CAPITOL NUSANTARA INDONESIA Tbk. PT"
+   }
+  },
+  "104267720261125091020": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-11-25",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-23",
@@ -5320,6 +5362,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) JAYA TRISHINDO Tbk, PT"
    }
   },
+  "104268720261125091034": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-25",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "HELI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) JAYA TRISHINDO Tbk, PT"
+   }
+  },
   "104268820261110190140": {
    "attempts": 1,
    "done": true,
@@ -5348,6 +5404,34 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KIOSON KOMERSIAL INDONESIA Tbk, PT"
    }
   },
+  "104268920261125144339": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-25",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "BCIC.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK JTRUST INDONESIA Tbk, PT"
+   }
+  },
+  "104268920261125183000": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-25",
+    "announcement_type": "CANCELLATION",
+    "meeting_type": "RUPSLB",
+    "recording_date": null,
+    "symbol": "BCIC.JK",
+    "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK JTRUST INDONESIA Tbk, PT"
+   }
+  },
   "104269020261110182206": {
    "attempts": 1,
    "done": true,
@@ -5355,6 +5439,20 @@
     "agm_date": "2026-12-17",
     "agm_time": "10:00:00",
     "announcement_date": "2026-11-10",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "BMHS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BUNDAMEDIK Tbk, PT"
+   }
+  },
+  "104269020261125091041": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-25",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-24",
@@ -6525,6 +6623,14 @@
     "symbol": "MINE.JK"
    }
   },
+  "104255320261123143742": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-23",
+    "symbol": "JECX.JK"
+   }
+  },
   "104255420261106105831": {
    "attempts": 5,
    "done": false,
@@ -6689,6 +6795,14 @@
     "symbol": "GDYR.JK"
    }
   },
+  "104260220261123144813": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-23",
+    "symbol": "BYAN.JK"
+   }
+  },
   "104260620261112104942": {
    "attempts": 2,
    "done": true,
@@ -6752,7 +6866,15 @@
     "agm_date": "2026-11-18",
     "symbol": "MTFN.JK"
    }
+  },
+  "104270320261124152731": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-24",
+    "symbol": "HADE.JK"
+   }
   }
  },
- "updated_on": "2026-11-24T21:05:40"
+ "updated_on": "2026-11-25T20:28:08"
 }
