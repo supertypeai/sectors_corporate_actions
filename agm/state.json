@@ -5474,6 +5474,11 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KOKA INDONESIA Tbk, PT"
    }
   },
+  "104269120261126091010": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
   "104269220261111114657": {
    "attempts": 1,
    "done": true,
@@ -5529,6 +5534,11 @@
     "symbol": "TAMU.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PELAYARAN TAMARIN SAMUDRA Tbk, PT"
    }
+  },
+  "104269420261126091018": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
   },
   "104269520261112102505": {
    "attempts": 1,
@@ -5907,6 +5917,11 @@
     "symbol": "PGJO.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAHTERA BUMI RAYA Tbk, PT"
    }
+  },
+  "104272520261126100834": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
   }
  },
  "minutes": {
@@ -6803,6 +6818,14 @@
     "symbol": "BYAN.JK"
    }
   },
+  "104260520261125163300": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-25",
+    "symbol": "JSMR.JK"
+   }
+  },
   "104260620261112104942": {
    "attempts": 2,
    "done": true,
@@ -6876,5 +6899,5 @@
    }
   }
  },
- "updated_on": "2026-11-25T20:28:08"
+ "updated_on": "2026-11-26T20:29:22"
 }
