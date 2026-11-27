@@ -5475,9 +5475,18 @@
    }
   },
   "104269120261126091010": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-26",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-25",
+    "symbol": "KOKA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KOKA INDONESIA Tbk, PT"
+   }
   },
   "104269220261111114657": {
    "attempts": 1,
@@ -5536,9 +5545,18 @@
    }
   },
   "104269420261126091018": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-26",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-25",
+    "symbol": "TAMU.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PELAYARAN TAMARIN SAMUDRA Tbk, PT"
+   }
   },
   "104269520261112102505": {
    "attempts": 1,
@@ -5922,6 +5940,20 @@
    "attempts": 1,
    "done": false,
    "note": "could not read the PDF"
+  },
+  "104272520261127091015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-27",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-24",
+    "symbol": "BCIC.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK JTRUST INDONESIA Tbk, PT"
+   }
   }
  },
  "minutes": {
@@ -6899,5 +6931,5 @@
    }
   }
  },
- "updated_on": "2026-11-26T20:29:22"
+ "updated_on": "2026-11-27T19:53:25"
 }
