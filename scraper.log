@@ -68473,3 +68473,8 @@
 2026-11-20 23:35:38 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 0
 2026-11-20 23:35:38 [INFO] - No records to upsert for scraper 'scraper_warrant' with cutoff 2026-10-21. Skipping DB insert.
 2026-11-20 23:35:38 [WARNING] - Warrant scrape returned no rows inside the 30-day window (cutoff 2026-10-21); skipping reconcile, nothing deleted.
+2026-11-28 00:58:34 [INFO] - Init Global Variable
+2026-11-28 00:58:35 [INFO] - Start scraping warrant for cutoff date: 2026-10-29
+2026-11-28 00:58:36 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 0
+2026-11-28 00:58:36 [INFO] - No records to upsert for scraper 'scraper_warrant' with cutoff 2026-10-29. Skipping DB insert.
+2026-11-28 00:58:36 [WARNING] - Warrant scrape returned no rows inside the 30-day window (cutoff 2026-10-29); skipping reconcile, nothing deleted.
