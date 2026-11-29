@@ -5600,6 +5600,11 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) UNI-CHARM INDONESIA Tbk, PT"
    }
   },
+  "104269620261128091008": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
   "104269720261113084402": {
    "attempts": 1,
    "done": true,
@@ -5613,6 +5618,11 @@
     "symbol": "JMAS.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) ASURANSI JIWA SYARIAH JASA MITRA ABADI Tbk, PT"
    }
+  },
+  "104269720261128091014": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
   },
   "104270020261113110618": {
    "attempts": 1,
@@ -5649,6 +5659,20 @@
     "agm_date": "2026-12-22",
     "agm_time": "10:00:00",
     "announcement_date": "2026-11-13",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-27",
+    "symbol": "WOMF.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WAHANA OTTOMITRA MULTIARTHA Tbk, PT"
+   }
+  },
+  "104270120261128091020": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-22",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-28",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-27",
@@ -6931,5 +6955,5 @@
    }
   }
  },
- "updated_on": "2026-11-27T19:53:25"
+ "updated_on": "2026-11-29T19:07:12"
 }
