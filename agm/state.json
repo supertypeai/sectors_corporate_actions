@@ -5601,9 +5601,18 @@
    }
   },
   "104269620261128091008": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-22",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-28",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-27",
+    "symbol": "UCID.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) UNI-CHARM INDONESIA Tbk, PT"
+   }
   },
   "104269720261113084402": {
    "attempts": 1,
@@ -5623,6 +5632,20 @@
    "attempts": 1,
    "done": false,
    "note": "could not read the PDF"
+  },
+  "104269720261130091014": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-22",
+    "agm_time": "09:30:00",
+    "announcement_date": "2026-11-30",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-11-27",
+    "symbol": "JMAS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) ASURANSI JIWA SYARIAH JASA MITRA ABADI Tbk, PT"
+   }
   },
   "104270020261113110618": {
    "attempts": 1,
@@ -5673,6 +5696,20 @@
     "agm_date": "2026-12-22",
     "agm_time": "10:00:00",
     "announcement_date": "2026-11-28",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-27",
+    "symbol": "WOMF.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WAHANA OTTOMITRA MULTIARTHA Tbk, PT"
+   }
+  },
+  "104270120261130091020": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-22",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-30",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-27",
@@ -5805,6 +5842,11 @@
     "symbol": "CBMF.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) CAHAYA BINTANG MEDAN Tbk, PT"
    }
+  },
+  "104271120261130111915": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
   },
   "104271220261116150907": {
    "attempts": 1,
@@ -5977,6 +6019,39 @@
     "recording_date": "2026-11-24",
     "symbol": "BCIC.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK JTRUST INDONESIA Tbk, PT"
+   }
+  },
+  "104272820261130154607": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-11-30",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "ATIC.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ANABATIC TECHNOLOGIES Tbk, PT"
+   }
+  },
+  "104272920261130173341": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
+  "104273020261130180152": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-11-30",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "TCPI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) TRANSCOAL PACIFIC Tbk, PT"
    }
   }
  },
@@ -6818,6 +6893,14 @@
     "symbol": "INCO.JK"
    }
   },
+  "104258820261126104246": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-26",
+    "symbol": "KMDS.JK"
+   }
+  },
   "104259020261119142827": {
    "attempts": 2,
    "done": true,
@@ -6890,6 +6973,27 @@
     "symbol": "IDEA.JK"
    }
   },
+  "104260820261126143038": {
+   "attempts": 1,
+   "done": false,
+   "note": "Could not resolve ticker for DFI RETAIL NUSANTARA Tbk, PT"
+  },
+  "104261020261126104436": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-26",
+    "symbol": "META.JK"
+   }
+  },
+  "104261720261127143627": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-27",
+    "symbol": "SMCB.JK"
+   }
+  },
   "104262420261103103011": {
    "attempts": 2,
    "done": true,
@@ -6955,5 +7059,5 @@
    }
   }
  },
- "updated_on": "2026-11-29T19:07:12"
+ "updated_on": "2026-12-01T00:01:24"
 }
