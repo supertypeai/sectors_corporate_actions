@@ -4769,6 +4769,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) TERREGRA ASIA ENERGY Tbk, PT"
    }
   },
+  "104266420261202091008": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-01",
+    "symbol": "TGRA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) TERREGRA ASIA ENERGY Tbk, PT"
+   }
+  },
   "104266520261117151357": {
    "attempts": 1,
    "done": true,
@@ -4776,6 +4790,20 @@
     "agm_date": "2026-12-28",
     "agm_time": "13:30:00",
     "announcement_date": "2026-11-17",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-01",
+    "symbol": "TGRA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) TERREGRA ASIA ENERGY Tbk, PT"
+   }
+  },
+  "104266520261202091015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-12-02",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-01",
@@ -5848,6 +5876,20 @@
    "done": false,
    "note": "could not read the PDF"
   },
+  "104271120261201093442": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-23",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-01",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-30",
+    "symbol": "PLAS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) POLARIS INVESTAMA TBK, PT."
+   }
+  },
   "104271220261116150907": {
    "attempts": 1,
    "done": true,
@@ -5855,6 +5897,20 @@
     "agm_date": "2026-12-23",
     "agm_time": "14:00:00",
     "announcement_date": "2026-11-16",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-30",
+    "symbol": "UNSP.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAKRIE SUMATERA PLANTATIONS Tbk, PT"
+   }
+  },
+  "104271220261201091015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-23",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-01",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-30",
@@ -6036,9 +6092,18 @@
    }
   },
   "104272920261130173341": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "09:00:00",
+    "announcement_date": "2026-11-30",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "BTPN.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK SMBC INDONESIA Tbk, PT"
+   }
   },
   "104273020261130180152": {
    "attempts": 1,
@@ -6974,9 +7039,17 @@
    }
   },
   "104260820261126143038": {
-   "attempts": 1,
+   "attempts": 2,
    "done": false,
    "note": "Could not resolve ticker for DFI RETAIL NUSANTARA Tbk, PT"
+  },
+  "104260920261126102446": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-26",
+    "symbol": "SDRA.JK"
+   }
   },
   "104261020261126104436": {
    "attempts": 2,
@@ -7000,6 +7073,14 @@
    "meeting": {
     "agm_date": "2026-11-03",
     "symbol": "MTPS.JK"
+   }
+  },
+  "104262520261201103859": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-01",
+    "symbol": "NSSS.JK"
    }
   },
   "104264720261110152129": {
@@ -7059,5 +7140,5 @@
    }
   }
  },
- "updated_on": "2026-12-01T00:01:24"
+ "updated_on": "2026-12-02T08:39:13"
 }
