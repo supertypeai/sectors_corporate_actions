@@ -4783,6 +4783,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) TERREGRA ASIA ENERGY Tbk, PT"
    }
   },
+  "104266420261202104847": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-01",
+    "symbol": "TGRA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) TERREGRA ASIA ENERGY Tbk, PT"
+   }
+  },
   "104266520261117151357": {
    "attempts": 1,
    "done": true,
@@ -4798,6 +4812,20 @@
    }
   },
   "104266520261202091015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-01",
+    "symbol": "TGRA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) TERREGRA ASIA ENERGY Tbk, PT"
+   }
+  },
+  "104266520261202104854": {
    "attempts": 1,
    "done": true,
    "meeting": {
@@ -5558,6 +5586,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRIMARINDO ASIA INFRASTRUCTURE Tbk, PT"
    }
   },
+  "104269320261202112238": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-29",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-04",
+    "symbol": "BIMA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRIMARINDO ASIA INFRASTRUCTURE Tbk, PT"
+   }
+  },
   "104269420261112001623": {
    "attempts": 1,
    "done": true,
@@ -6117,6 +6159,90 @@
     "recording_date": "2026-12-14",
     "symbol": "TCPI.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) TRANSCOAL PACIFIC Tbk, PT"
+   }
+  },
+  "104273220261203135827": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-11",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-17",
+    "symbol": "ANDI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ANDIRA AGRO Tbk, PT"
+   }
+  },
+  "104273320261202163719": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-08",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-16",
+    "symbol": "BPFI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WOORI FINANCE INDONESIA Tbk, PT"
+   }
+  },
+  "104273420261202161554": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-08",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-02",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-16",
+    "symbol": "SWAT.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SRIWAHANA ADITYAKARTA Tbk, PT"
+   }
+  },
+  "104273820261203103746": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-01",
+    "symbol": "ADHI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ADHI KARYA (PERSERO) Tbk, PT"
+   }
+  },
+  "104273920261203123822": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-18",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-17",
+    "symbol": "LTLS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) LAUTAN LUAS Tbk, PT"
+   }
+  },
+  "104274020261203130655": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-11",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-03",
+    "symbol": "LABA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GREEN POWER GROUP Tbk, PT"
    }
   }
  },
@@ -7039,7 +7165,7 @@
    }
   },
   "104260820261126143038": {
-   "attempts": 2,
+   "attempts": 3,
    "done": false,
    "note": "Could not resolve ticker for DFI RETAIL NUSANTARA Tbk, PT"
   },
@@ -7067,6 +7193,14 @@
     "symbol": "SMCB.JK"
    }
   },
+  "104261920261130094848": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-30",
+    "symbol": "AGRS.JK"
+   }
+  },
   "104262420261103103011": {
    "attempts": 2,
    "done": true,
@@ -7081,6 +7215,14 @@
    "meeting": {
     "agm_date": "2026-12-01",
     "symbol": "NSSS.JK"
+   }
+  },
+  "104262820261202101411": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-02",
+    "symbol": "AVIA.JK"
    }
   },
   "104264720261110152129": {
@@ -7138,7 +7280,15 @@
     "agm_date": "2026-11-24",
     "symbol": "HADE.JK"
    }
+  },
+  "104271420261201093122": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-01",
+    "symbol": "BMBL.JK"
+   }
   }
  },
- "updated_on": "2026-12-02T08:39:13"
+ "updated_on": "2026-12-03T13:16:13"
 }
