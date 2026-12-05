@@ -5600,6 +5600,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRIMARINDO ASIA INFRASTRUCTURE Tbk, PT"
    }
   },
+  "104269320261205091007": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-29",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-05",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-04",
+    "symbol": "BIMA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRIMARINDO ASIA INFRASTRUCTURE Tbk, PT"
+   }
+  },
   "104269420261112001623": {
    "attempts": 1,
    "done": true,
@@ -5878,6 +5892,20 @@
     "agm_date": "2026-12-29",
     "agm_time": "10:30:00",
     "announcement_date": "2026-11-20",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-04",
+    "symbol": "MARI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MAHAKA RADIO INTEGRA Tbk, PT"
+   }
+  },
+  "104270820261205091015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-29",
+    "agm_time": "10:30:00",
+    "announcement_date": "2026-12-05",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-04",
@@ -7347,7 +7375,7 @@
    }
   },
   "104260820261126143038": {
-   "attempts": 4,
+   "attempts": 5,
    "done": false,
    "note": "Could not resolve ticker for DFI RETAIL NUSANTARA Tbk, PT"
   },
@@ -7399,6 +7427,14 @@
     "symbol": "NSSS.JK"
    }
   },
+  "104262720261125103305": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-11-25",
+    "symbol": "BAIK.JK"
+   }
+  },
   "104262820261202101411": {
    "attempts": 2,
    "done": true,
@@ -7408,9 +7444,12 @@
    }
   },
   "104262920261202102048": {
-   "attempts": 1,
-   "done": false,
-   "note": "Failed to download a valid PDF from https://web.ksei.co.id/publications/corporate-action-schedules/minutes-of-meeting?file=104262920261202102048"
+   "attempts": 3,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-02",
+    "symbol": "PDPP.JK"
+   }
   },
   "104263220261203100950": {
    "attempts": 2,
@@ -7485,5 +7524,5 @@
    }
   }
  },
- "updated_on": "2026-12-04T19:46:24"
+ "updated_on": "2026-12-05T19:12:39"
 }
