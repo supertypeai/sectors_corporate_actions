@@ -5843,6 +5843,20 @@
     "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) VISI MEDIA ASIA Tbk, PT"
    }
   },
+  "104270220261208230000": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-09",
+    "agm_time": "13:00:00",
+    "announcement_date": "2026-12-08",
+    "announcement_type": "CANCELLATION",
+    "meeting_type": "RUPSLB",
+    "recording_date": null,
+    "symbol": "VIVA.JK",
+    "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) VISI MEDIA ASIA Tbk, PT"
+   }
+  },
   "104270320261116083828": {
    "attempts": 1,
    "done": true,
@@ -6184,6 +6198,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAHTERA BUMI RAYA Tbk, PT"
    }
   },
+  "104272320261208094854": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-30",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-08",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-07",
+    "symbol": "PGJO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAHTERA BUMI RAYA Tbk, PT"
+   }
+  },
   "104272520261126100834": {
    "attempts": 1,
    "done": false,
@@ -6441,6 +6469,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KROM BANK INDONESIA Tbk, PT"
    }
   },
+  "104275020261208170530": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-08",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "BBSI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KROM BANK INDONESIA Tbk, PT"
+   }
+  },
   "104275120261204212631": {
    "attempts": 1,
    "done": true,
@@ -6481,6 +6523,34 @@
     "recording_date": "2026-12-21",
     "symbol": "ENHO.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ELNUSA Tbk, PT"
+   }
+  },
+  "104275420261208160155": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-14",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-08",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-22",
+    "symbol": "SMCB.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SOLUSI BANGUN INDONESIA Tbk, PT"
+   }
+  },
+  "104275520261208170353": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-14",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-08",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-22",
+    "symbol": "INPP.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) INDONESIAN PARADISE PROPERTY Tbk, PT"
    }
   }
  },
@@ -7495,6 +7565,11 @@
     "symbol": "RLCO.JK"
    }
   },
+  "104263620261207143250": {
+   "attempts": 1,
+   "done": false,
+   "note": "Could not resolve ticker for ATLAS NEXUS GROUP Tbk, PT"
+  },
   "104264720261110152129": {
    "attempts": 2,
    "done": true,
@@ -7560,5 +7635,5 @@
    }
   }
  },
- "updated_on": "2026-12-08T00:27:31"
+ "updated_on": "2026-12-08T22:18:32"
 }
