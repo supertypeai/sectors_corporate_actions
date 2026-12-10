@@ -7281,6 +7281,14 @@
    "done": false,
    "note": "Could not resolve ticker for PERUSAHAAN PERSEROAN (PERSERO) PT BANK SYARIAH INDONESIA Tbk"
   },
+  "104255520261207105335": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-07",
+    "symbol": "TAMA.JK"
+   }
+  },
   "104255620261109105517": {
    "attempts": 2,
    "done": true,
@@ -7566,9 +7574,17 @@
    }
   },
   "104263620261207143250": {
-   "attempts": 1,
+   "attempts": 2,
    "done": false,
    "note": "Could not resolve ticker for ATLAS NEXUS GROUP Tbk, PT"
+  },
+  "104263720261207093942": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-07",
+    "symbol": "GULA.JK"
+   }
   },
   "104264720261110152129": {
    "attempts": 2,
@@ -7635,5 +7651,5 @@
    }
   }
  },
- "updated_on": "2026-12-08T22:18:32"
+ "updated_on": "2026-12-10T02:05:42"
 }
