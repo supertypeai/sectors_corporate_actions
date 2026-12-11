@@ -6287,6 +6287,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
    }
   },
+  "104273120261210135523": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-10",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "GGRP.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
+   }
+  },
   "104273220261203135827": {
    "attempts": 1,
    "done": true,
@@ -7574,7 +7588,7 @@
    }
   },
   "104263620261207143250": {
-   "attempts": 2,
+   "attempts": 3,
    "done": false,
    "note": "Could not resolve ticker for ATLAS NEXUS GROUP Tbk, PT"
   },
@@ -7585,6 +7599,19 @@
     "agm_date": "2026-12-07",
     "symbol": "GULA.JK"
    }
+  },
+  "104264220261209104700": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-09",
+    "symbol": "ARTI.JK"
+   }
+  },
+  "104264320261207105904": {
+   "attempts": 1,
+   "done": false,
+   "note": "Summarizer did not finish within 300s"
   },
   "104264720261110152129": {
    "attempts": 2,
@@ -7600,6 +7627,14 @@
    "meeting": {
     "agm_date": "2026-11-13",
     "symbol": "ARMY.JK"
+   }
+  },
+  "104265420261209104432": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-09",
+    "symbol": "PART.JK"
    }
   },
   "104265520261104164644": {
@@ -7642,6 +7677,14 @@
     "symbol": "HADE.JK"
    }
   },
+  "104271320261208105954": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-08",
+    "symbol": "GMFI.JK"
+   }
+  },
   "104271420261201093122": {
    "attempts": 2,
    "done": true,
@@ -7651,5 +7694,5 @@
    }
   }
  },
- "updated_on": "2026-12-10T02:05:42"
+ "updated_on": "2026-12-11T04:26:48"
 }
