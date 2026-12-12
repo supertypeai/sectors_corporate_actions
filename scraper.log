@@ -68483,3 +68483,9 @@
 2026-12-05 00:32:49 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 0
 2026-12-05 00:32:49 [INFO] - No records to upsert for scraper 'scraper_warrant' with cutoff 2026-11-05. Skipping DB insert.
 2026-12-05 00:32:49 [WARNING] - Warrant scrape returned no rows inside the 30-day window (cutoff 2026-11-05); skipping reconcile, nothing deleted.
+2026-12-12 09:05:26 [INFO] - Init Global Variable
+2026-12-12 09:05:27 [INFO] - Start scraping warrant for cutoff date: 2026-11-12
+2026-12-12 09:05:28 [WARNING] - Skipping 'ANDA' - Not found in idx_company_profile table!
+2026-12-12 09:05:28 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 0
+2026-12-12 09:05:28 [INFO] - No records to upsert for scraper 'scraper_warrant' with cutoff 2026-11-12. Skipping DB insert.
+2026-12-12 09:05:28 [WARNING] - Warrant scrape returned no rows inside the 30-day window (cutoff 2026-11-12); skipping reconcile, nothing deleted.
