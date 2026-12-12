@@ -6566,6 +6566,20 @@
     "symbol": "INPP.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) INDONESIAN PARADISE PROPERTY Tbk, PT"
    }
+  },
+  "104275620261211145214": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-11",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-10",
+    "symbol": "TAMA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) LANCARTAMA SEJATI Tbk, PT"
+   }
   }
  },
  "minutes": {
@@ -7588,7 +7602,7 @@
    }
   },
   "104263620261207143250": {
-   "attempts": 3,
+   "attempts": 4,
    "done": false,
    "note": "Could not resolve ticker for ATLAS NEXUS GROUP Tbk, PT"
   },
@@ -7609,9 +7623,12 @@
    }
   },
   "104264320261207105904": {
-   "attempts": 1,
-   "done": false,
-   "note": "Summarizer did not finish within 300s"
+   "attempts": 3,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-07",
+    "symbol": "GTRA.JK"
+   }
   },
   "104264720261110152129": {
    "attempts": 2,
@@ -7629,6 +7646,14 @@
     "symbol": "ARMY.JK"
    }
   },
+  "104265320261209110331": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-09",
+    "symbol": "IGAR.JK"
+   }
+  },
   "104265420261209104432": {
    "attempts": 2,
    "done": true,
@@ -7643,6 +7668,14 @@
    "meeting": {
     "agm_date": "2026-11-04",
     "symbol": "AMOR.JK"
+   }
+  },
+  "104265620261209095916": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-09",
+    "symbol": "RANC.JK"
    }
   },
   "104267320261116113132": {
@@ -7694,5 +7727,5 @@
    }
   }
  },
- "updated_on": "2026-12-11T04:26:48"
+ "updated_on": "2026-12-12T04:04:27"
 }
