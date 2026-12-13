@@ -7602,7 +7602,7 @@
    }
   },
   "104263620261207143250": {
-   "attempts": 4,
+   "attempts": 5,
    "done": false,
    "note": "Could not resolve ticker for ATLAS NEXUS GROUP Tbk, PT"
   },
@@ -7727,5 +7727,5 @@
    }
   }
  },
- "updated_on": "2026-12-12T04:04:27"
+ "updated_on": "2026-12-13T02:40:30"
 }
