@@ -6245,6 +6245,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ANABATIC TECHNOLOGIES Tbk, PT"
    }
   },
+  "104272820261215091007": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "ATIC.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ANABATIC TECHNOLOGIES Tbk, PT"
+   }
+  },
   "104272920261130173341": {
    "attempts": 2,
    "done": true,
@@ -6259,6 +6273,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK SMBC INDONESIA Tbk, PT"
    }
   },
+  "104272920261215091013": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "09:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "BTPN.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK SMBC INDONESIA Tbk, PT"
+   }
+  },
   "104273020261130180152": {
    "attempts": 1,
    "done": true,
@@ -6266,6 +6294,20 @@
     "agm_date": "2027-01-06",
     "agm_time": "14:00:00",
     "announcement_date": "2026-11-30",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "TCPI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) TRANSCOAL PACIFIC Tbk, PT"
+   }
+  },
+  "104273020261215091019": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-15",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-14",
@@ -6579,6 +6621,67 @@
     "recording_date": "2026-12-10",
     "symbol": "TAMA.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) LANCARTAMA SEJATI Tbk, PT"
+   }
+  },
+  "104275820261214140821": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
+  "104275920261214155934": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-21",
+    "agm_time": "09:30:00",
+    "announcement_date": "2026-12-14",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-11",
+    "symbol": "ARTI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) RATU PRABU ENERGI Tbk, PT"
+   }
+  },
+  "104275920261215000000": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-21",
+    "agm_time": "09:30:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "CANCELLATION",
+    "meeting_type": "RUPST",
+    "recording_date": null,
+    "symbol": "ARTI.JK",
+    "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) RATU PRABU ENERGI Tbk, PT"
+   }
+  },
+  "104276020261214184109": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-20",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-14",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-28",
+    "symbol": "NETV.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MDTV MEDIA TECHNOLOGIES Tbk, PT"
+   }
+  },
+  "104276120261214233843": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-20",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-14",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-28",
+    "symbol": "WICO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WICAKSANA OVERSEAS INTERNATIONAL Tbk, PT"
    }
   }
  },
@@ -7199,6 +7302,11 @@
     "symbol": "HRTA.JK"
    }
   },
+  "104251120261211145931": {
+   "attempts": 1,
+   "done": false,
+   "note": "Could not resolve ticker for BHINEKA INOVASI KETAHANAN ENERGI Tbk, PT"
+  },
   "104251420261029135039": {
    "attempts": 5,
    "done": false,
@@ -7678,6 +7786,30 @@
     "symbol": "RANC.JK"
    }
   },
+  "104265720261210104407": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-10",
+    "symbol": "HALO.JK"
+   }
+  },
+  "104266620261211103109": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-11",
+    "symbol": "BINA.JK"
+   }
+  },
+  "104266720261211111134": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-11",
+    "symbol": "BINA.JK"
+   }
+  },
   "104267320261116113132": {
    "attempts": 5,
    "done": true,
@@ -7727,5 +7859,5 @@
    }
   }
  },
- "updated_on": "2026-12-14T02:24:53"
+ "updated_on": "2026-12-15T08:28:48"
 }
