@@ -68495,3 +68495,9 @@
 2026-12-15 04:22:58 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 0
 2026-12-15 04:22:58 [INFO] - No records to upsert for scraper 'scraper_warrant' with cutoff 2026-11-15. Skipping DB insert.
 2026-12-15 04:22:58 [WARNING] - Warrant scrape returned no rows inside the 30-day window (cutoff 2026-11-15); skipping reconcile, nothing deleted.
+2026-12-15 04:32:42 [INFO] - Init Global Variable
+2026-12-15 04:32:43 [INFO] - Start scraping warrant for cutoff date: 2026-11-15
+2026-12-15 04:32:46 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 1
+2026-12-15 04:32:46 [INFO] - Data to upsert: ANDA.JK | date: 2026-12-15
+2026-12-15 04:32:47 [INFO] - Successfully upserted 1 data to database
+2026-12-15 04:32:47 [INFO] - idx_warrant: 1 rows in 1-month window (trading_period_start >= 2026-11-15), 0 stale (missing from recent scrape)
