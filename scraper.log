@@ -68507,3 +68507,9 @@
 2026-12-16 04:29:51 [INFO] - Data to upsert: ANDA.JK | date: 2026-12-15
 2026-12-16 04:29:51 [INFO] - Successfully upserted 1 data to database
 2026-12-16 04:29:52 [INFO] - idx_warrant: 1 rows in 1-month window (trading_period_start >= 2026-11-16), 0 stale (missing from recent scrape)
+2026-12-16 19:33:16 [INFO] - Init Global Variable
+2026-12-16 19:33:17 [INFO] - Start scraping warrant for cutoff date: 2026-11-16
+2026-12-16 19:33:19 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 1
+2026-12-16 19:33:19 [INFO] - Data to upsert: ANDA.JK | date: 2026-12-15
+2026-12-16 19:33:19 [INFO] - Successfully upserted 1 data to database
+2026-12-16 19:33:20 [INFO] - idx_warrant: 1 rows in 1-month window (trading_period_start >= 2026-11-16), 0 stale (missing from recent scrape)
