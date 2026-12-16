@@ -6287,6 +6287,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK SMBC INDONESIA Tbk, PT"
    }
   },
+  "104272920261215180251": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-06",
+    "agm_time": "09:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-14",
+    "symbol": "BTPN.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BANK SMBC INDONESIA Tbk, PT"
+   }
+  },
   "104273020261130180152": {
    "attempts": 1,
    "done": true,
@@ -6624,7 +6638,7 @@
    }
   },
   "104275820261214140821": {
-   "attempts": 1,
+   "attempts": 2,
    "done": false,
    "note": "could not read the PDF"
   },
@@ -6682,6 +6696,62 @@
     "recording_date": "2026-12-28",
     "symbol": "WICO.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WICAKSANA OVERSEAS INTERNATIONAL Tbk, PT"
+   }
+  },
+  "104276220261215150925": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-22",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-29",
+    "symbol": "TRGU.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) CERESTAR INDONESIA Tbk, PT"
+   }
+  },
+  "104276320261216091009": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-21",
+    "agm_time": "09:30:00",
+    "announcement_date": "2026-12-16",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-11",
+    "symbol": "ARTI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) RATU PRABU ENERGI Tbk, PT"
+   }
+  },
+  "104276420261215191809": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-22",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-29",
+    "symbol": "BNBR.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) BAKRIE & BROTHERS Tbk, PT"
+   }
+  },
+  "104276620261215175600": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-21",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-15",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-29",
+    "symbol": "TRIN.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PERINTIS TRINITI PROPERTI Tbk, PT"
    }
   }
  },
@@ -7303,7 +7373,7 @@
    }
   },
   "104251120261211145931": {
-   "attempts": 1,
+   "attempts": 2,
    "done": false,
    "note": "Could not resolve ticker for BHINEKA INOVASI KETAHANAN ENERGI Tbk, PT"
   },
@@ -7794,6 +7864,14 @@
     "symbol": "HALO.JK"
    }
   },
+  "104266120261211103715": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-11",
+    "symbol": "PANS.JK"
+   }
+  },
   "104266620261211103109": {
    "attempts": 2,
    "done": true,
@@ -7808,6 +7886,14 @@
    "meeting": {
     "agm_date": "2026-12-11",
     "symbol": "BINA.JK"
+   }
+  },
+  "104266820261215103035": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-15",
+    "symbol": "ROTI.JK"
    }
   },
   "104267320261116113132": {
@@ -7857,7 +7943,15 @@
     "agm_date": "2026-12-01",
     "symbol": "BMBL.JK"
    }
+  },
+  "104274020261211104247": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-11",
+    "symbol": "LABA.JK"
+   }
   }
  },
- "updated_on": "2026-12-15T08:28:48"
+ "updated_on": "2026-12-16T05:02:42"
 }
