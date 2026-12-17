@@ -6427,6 +6427,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WOORI FINANCE INDONESIA Tbk, PT"
    }
   },
+  "104273320261217091007": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-08",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-17",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-16",
+    "symbol": "BPFI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WOORI FINANCE INDONESIA Tbk, PT"
+   }
+  },
   "104273420261202161554": {
    "attempts": 1,
    "done": true,
@@ -6440,6 +6454,11 @@
     "symbol": "SWAT.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SRIWAHANA ADITYAKARTA Tbk, PT"
    }
+  },
+  "104273420261217091014": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
   },
   "104273720261203222758": {
    "attempts": 1,
@@ -6812,6 +6831,20 @@
     "agm_date": "2027-01-27",
     "agm_time": "11:00:00",
     "announcement_date": "2026-12-16",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-11-30",
+    "symbol": "MPOW.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MEGAPOWER MAKMUR Tbk, PT"
+   }
+  },
+  "104276720261217091022": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-17",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-11-30",
@@ -7452,9 +7485,9 @@
    }
   },
   "104251120261211145931": {
-   "attempts": 3,
+   "attempts": 4,
    "done": false,
-   "note": "Could not resolve ticker for BHINEKA INOVASI KETAHANAN ENERGI Tbk, PT"
+   "note": "Failed to download a valid PDF from https://web.ksei.co.id/publications/corporate-action-schedules/minutes-of-meeting?file=104251120261211145931"
   },
   "104251420261029135039": {
    "attempts": 5,
@@ -7903,6 +7936,14 @@
     "symbol": "WIRG.JK"
    }
   },
+  "104264820261215155236": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-15",
+    "symbol": "EAST.JK"
+   }
+  },
   "104265220261113092021": {
    "attempts": 2,
    "done": true,
@@ -7999,6 +8040,30 @@
     "symbol": "BOSS.JK"
    }
   },
+  "104268320261216111228": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "HITS.JK"
+   }
+  },
+  "104268520261216121000": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "HITS.JK"
+   }
+  },
+  "104268720261217104140": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "symbol": "HELI.JK"
+   }
+  },
   "104269220261118111508": {
    "attempts": 3,
    "done": true,
@@ -8040,5 +8105,5 @@
    }
   }
  },
- "updated_on": "2026-12-16T20:15:25"
+ "updated_on": "2026-12-17T17:13:00"
 }
