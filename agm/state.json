@@ -6385,6 +6385,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
    }
   },
+  "104273120261218091132": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "GGRP.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
+   }
+  },
   "104273220261203135827": {
    "attempts": 1,
    "done": true,
@@ -6456,9 +6470,18 @@
    }
   },
   "104273420261217091014": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-08",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-17",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-16",
+    "symbol": "SWAT.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SRIWAHANA ADITYAKARTA Tbk, PT"
+   }
   },
   "104273720261203222758": {
    "attempts": 1,
@@ -6467,6 +6490,20 @@
     "agm_date": "2027-01-11",
     "agm_time": "14:00:00",
     "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-17",
+    "symbol": "PTPW.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRATAMA WIDYA Tbk, PT"
+   }
+  },
+  "104273720261218091016": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-11",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-18",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-17",
@@ -6495,6 +6532,20 @@
     "agm_date": "2027-01-18",
     "agm_time": "14:00:00",
     "announcement_date": "2026-12-03",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-17",
+    "symbol": "LTLS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) LAUTAN LUAS Tbk, PT"
+   }
+  },
+  "104273920261218091023": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-18",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-18",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-17",
@@ -6864,6 +6915,67 @@
     "recording_date": "2026-12-30",
     "symbol": "ENAK.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) CHAMP RESTO INDONESIA Tbk, PT"
+   }
+  },
+  "104276920261218143530": {
+   "attempts": 1,
+   "done": false,
+   "note": "could not read the PDF"
+  },
+  "104277020261218151039": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-26",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "SKBM.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) SEKAR BUMI Tbk, PT"
+   }
+  },
+  "104277120261218205327": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "PGEO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PERTAMINA GEOTHERMAL ENERGY Tbk, PT"
+   }
+  },
+  "104277220261218193421": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "PPRI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PAPEROCKS INDONESIA Tbk, PT"
+   }
+  },
+  "104277320261218210429": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "13:00:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "COCO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WAHANA INTERFOOD NUSANTARA Tbk, PT"
    }
   }
  },
@@ -7485,9 +7597,9 @@
    }
   },
   "104251120261211145931": {
-   "attempts": 4,
+   "attempts": 5,
    "done": false,
-   "note": "Failed to download a valid PDF from https://web.ksei.co.id/publications/corporate-action-schedules/minutes-of-meeting?file=104251120261211145931"
+   "note": "Could not resolve ticker for BHINEKA INOVASI KETAHANAN ENERGI Tbk, PT"
   },
   "104251420261029135039": {
    "attempts": 5,
@@ -7851,6 +7963,15 @@
     "symbol": "NSSS.JK"
    }
   },
+  "104262620261216113809": {
+   "attempts": 1,
+   "done": false,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "PACK.JK"
+   },
+   "note": "None"
+  },
   "104262720261125103305": {
    "attempts": 2,
    "done": true,
@@ -7942,6 +8063,14 @@
    "meeting": {
     "agm_date": "2026-12-15",
     "symbol": "EAST.JK"
+   }
+  },
+  "104264920261215135812": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-15",
+    "symbol": "ACST.JK"
    }
   },
   "104265220261113092021": {
@@ -8040,12 +8169,33 @@
     "symbol": "BOSS.JK"
    }
   },
+  "104267820261216144147": {
+   "attempts": 1,
+   "done": false,
+   "note": "Failed to download a valid PDF from https://web.ksei.co.id/publications/corporate-action-schedules/minutes-of-meeting?file=104267820261216144147"
+  },
+  "104268020261216144452": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "CBRE.JK"
+   }
+  },
   "104268320261216111228": {
    "attempts": 2,
    "done": true,
    "meeting": {
     "agm_date": "2026-12-16",
     "symbol": "HITS.JK"
+   }
+  },
+  "104268420261216153229": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "SRTG.JK"
    }
   },
   "104268520261216121000": {
@@ -8105,5 +8255,5 @@
    }
   }
  },
- "updated_on": "2026-12-17T17:13:00"
+ "updated_on": "2026-12-18T17:06:47"
 }
