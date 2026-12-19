@@ -6399,6 +6399,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
    }
   },
+  "104273120261219143516": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "GGRP.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GUNUNG RAJA PAKSI Tbk, PT"
+   }
+  },
   "104273220261203135827": {
    "attempts": 1,
    "done": true,
@@ -6511,6 +6525,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRATAMA WIDYA Tbk, PT"
    }
   },
+  "104273720261219000000": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-11",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "CANCELLATION",
+    "meeting_type": "RUPSLB",
+    "recording_date": null,
+    "symbol": "PTPW.JK",
+    "title": "Pembatalan Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) PRATAMA WIDYA Tbk, PT"
+   }
+  },
   "104273820261203103746": {
    "attempts": 1,
    "done": true,
@@ -6581,6 +6609,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KDB TIFA FINANCE Tbk, PT"
    }
   },
+  "104274120261219143522": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "09:45:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "TFIN.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KDB TIFA FINANCE Tbk, PT"
+   }
+  },
   "104274220261204143748": {
    "attempts": 1,
    "done": true,
@@ -6588,6 +6630,20 @@
     "agm_date": "2027-01-12",
     "agm_time": "15:00:00",
     "announcement_date": "2026-12-04",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "DMMX.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) DIGITAL MEDIATAMA MAXIMA Tbk, PT"
+   }
+  },
+  "104274220261219143530": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "15:00:00",
+    "announcement_date": "2026-12-19",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-18",
@@ -6609,6 +6665,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) NFC INDONESIA Tbk, PT"
    }
   },
+  "104274320261219143536": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "13:30:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "NFCX.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) NFC INDONESIA Tbk, PT"
+   }
+  },
   "104274720261204205842": {
    "attempts": 1,
    "done": true,
@@ -6623,6 +6693,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WASKITA KARYA (PERSERO) Tbk, PT"
    }
   },
+  "104274720261219143612": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "WSKT.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WASKITA KARYA (PERSERO) Tbk, PT"
+   }
+  },
   "104274820261204175654": {
    "attempts": 1,
    "done": true,
@@ -6630,6 +6714,20 @@
     "agm_date": "2027-01-12",
     "agm_time": "10:30:00",
     "announcement_date": "2026-12-04",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "MCAS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) M CASH INTEGRASI Tbk, PT"
+   }
+  },
+  "104274820261219143621": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:30:00",
+    "announcement_date": "2026-12-19",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-18",
@@ -6665,6 +6763,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KROM BANK INDONESIA Tbk, PT"
    }
   },
+  "104275020261219143627": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-12",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-19",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "BBSI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KROM BANK INDONESIA Tbk, PT"
+   }
+  },
   "104275120261204212631": {
    "attempts": 1,
    "done": true,
@@ -6672,6 +6784,20 @@
     "agm_date": "2027-01-29",
     "agm_time": "10:00:00",
     "announcement_date": "2026-12-04",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "UNVR.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) UNILEVER INDONESIA Tbk, PT"
+   }
+  },
+  "104275120261219143635": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-29",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-19",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-18",
@@ -6918,9 +7044,18 @@
    }
   },
   "104276920261218143530": {
-   "attempts": 1,
-   "done": false,
-   "note": "could not read the PDF"
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-18",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "ARKO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ARKORA HYDRO Tbk, PT"
+   }
   },
   "104277020261218151039": {
    "attempts": 1,
@@ -7964,7 +8099,7 @@
    }
   },
   "104262620261216113809": {
-   "attempts": 1,
+   "attempts": 2,
    "done": false,
    "meeting": {
     "agm_date": "2026-12-16",
@@ -8170,9 +8305,12 @@
    }
   },
   "104267820261216144147": {
-   "attempts": 1,
-   "done": false,
-   "note": "Failed to download a valid PDF from https://web.ksei.co.id/publications/corporate-action-schedules/minutes-of-meeting?file=104267820261216144147"
+   "attempts": 3,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-16",
+    "symbol": "ASJT.JK"
+   }
   },
   "104268020261216144452": {
    "attempts": 2,
@@ -8255,5 +8393,5 @@
    }
   }
  },
- "updated_on": "2026-12-18T17:06:47"
+ "updated_on": "2026-12-19T15:53:37"
 }
