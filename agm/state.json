@@ -6805,6 +6805,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) UNILEVER INDONESIA Tbk, PT"
    }
   },
+  "104275120261221094610": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-29",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-21",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-18",
+    "symbol": "UNVR.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) UNILEVER INDONESIA Tbk, PT"
+   }
+  },
   "104275220261207174905": {
    "attempts": 1,
    "done": true,
@@ -7029,6 +7043,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MEGAPOWER MAKMUR Tbk, PT"
    }
   },
+  "104276720261221104947": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-27",
+    "agm_time": "11:00:00",
+    "announcement_date": "2026-12-21",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-30",
+    "symbol": "MPOW.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) MEGAPOWER MAKMUR Tbk, PT"
+   }
+  },
   "104276820261216160451": {
    "attempts": 1,
    "done": true,
@@ -7111,6 +7139,20 @@
     "recording_date": "2026-12-30",
     "symbol": "COCO.JK",
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) WAHANA INTERFOOD NUSANTARA Tbk, PT"
+   }
+  },
+  "104277420261221151729": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "13:00:00",
+    "announcement_date": "2026-12-21",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-18",
+    "symbol": "KRYA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) BANGUN KARYA PERKASA JAYA Tbk, PT"
    }
   }
  },
@@ -8099,7 +8141,7 @@
    }
   },
   "104262620261216113809": {
-   "attempts": 2,
+   "attempts": 3,
    "done": false,
    "meeting": {
     "agm_date": "2026-12-16",
@@ -8288,6 +8330,14 @@
     "symbol": "ROTI.JK"
    }
   },
+  "104267120261217103645": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "symbol": "MBTO.JK"
+   }
+  },
   "104267320261116113132": {
    "attempts": 5,
    "done": true,
@@ -8320,6 +8370,14 @@
     "symbol": "CBRE.JK"
    }
   },
+  "104268120261217103151": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "symbol": "BESS.JK"
+   }
+  },
   "104268320261216111228": {
    "attempts": 2,
    "done": true,
@@ -8350,6 +8408,14 @@
    "meeting": {
     "agm_date": "2026-12-17",
     "symbol": "HELI.JK"
+   }
+  },
+  "104269020261217104849": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-17",
+    "symbol": "BMHS.JK"
    }
   },
   "104269220261118111508": {
@@ -8393,5 +8459,5 @@
    }
   }
  },
- "updated_on": "2026-12-20T16:06:21"
+ "updated_on": "2026-12-21T20:17:02"
 }
