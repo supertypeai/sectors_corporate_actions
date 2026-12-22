@@ -6833,6 +6833,20 @@
     "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) YUPI INDO JELLY GUM Tbk, PT"
    }
   },
+  "104275220261222091008": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-13",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-22",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-21",
+    "symbol": "YUPI.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) YUPI INDO JELLY GUM Tbk, PT"
+   }
+  },
   "104275320261207183415": {
    "attempts": 1,
    "done": true,
@@ -6840,6 +6854,20 @@
     "agm_date": "2027-01-13",
     "agm_time": "14:00:00",
     "announcement_date": "2026-12-07",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2026-12-21",
+    "symbol": "ENHO.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) ELNUSA Tbk, PT"
+   }
+  },
+  "104275320261222174049": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-13",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-22",
     "announcement_type": "NEW",
     "meeting_type": "RUPSLB",
     "recording_date": "2026-12-21",
@@ -7148,6 +7176,48 @@
     "agm_date": "2026-12-28",
     "agm_time": "13:00:00",
     "announcement_date": "2026-12-21",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPST",
+    "recording_date": "2026-12-18",
+    "symbol": "KRYA.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Tahunan (RUPST) BANGUN KARYA PERKASA JAYA Tbk, PT"
+   }
+  },
+  "104277520261222114307": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-28",
+    "agm_time": "14:00:00",
+    "announcement_date": "2026-12-22",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2027-01-04",
+    "symbol": "KIAS.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) KERAMIKA INDONESIA ASSOSIASI Tbk, PT"
+   }
+  },
+  "104277620261222123015": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2027-01-28",
+    "agm_time": "10:00:00",
+    "announcement_date": "2026-12-22",
+    "announcement_type": "NEW",
+    "meeting_type": "RUPSLB",
+    "recording_date": "2027-01-04",
+    "symbol": "BLTZ.JK",
+    "title": "Pemberitahuan Rapat Umum Pemegang Saham Luar Biasa (RUPSLB) GRAHA LAYAR PRIMA Tbk. PT"
+   }
+  },
+  "104277820261222133324": {
+   "attempts": 1,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-28",
+    "agm_time": "13:00:00",
+    "announcement_date": "2026-12-22",
     "announcement_type": "NEW",
     "meeting_type": "RUPST",
     "recording_date": "2026-12-18",
@@ -8141,7 +8211,7 @@
    }
   },
   "104262620261216113809": {
-   "attempts": 3,
+   "attempts": 4,
    "done": false,
    "meeting": {
     "agm_date": "2026-12-16",
@@ -8418,12 +8488,36 @@
     "symbol": "BMHS.JK"
    }
   },
+  "104269120261218143450": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "symbol": "KOKA.JK"
+   }
+  },
   "104269220261118111508": {
    "attempts": 3,
    "done": true,
    "meeting": {
     "agm_date": "2026-11-18",
     "symbol": "MTFN.JK"
+   }
+  },
+  "104269420261218102502": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "symbol": "TAMU.JK"
+   }
+  },
+  "104269520261221143750": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-21",
+    "symbol": "ROCK.JK"
    }
   },
   "104270320261124152731": {
@@ -8457,7 +8551,23 @@
     "agm_date": "2026-12-11",
     "symbol": "LABA.JK"
    }
+  },
+  "104275620261218103132": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-18",
+    "symbol": "TAMA.JK"
+   }
+  },
+  "104276320261221104149": {
+   "attempts": 2,
+   "done": true,
+   "meeting": {
+    "agm_date": "2026-12-21",
+    "symbol": "ARTI.JK"
+   }
   }
  },
- "updated_on": "2026-12-21T20:17:02"
+ "updated_on": "2026-12-22T18:03:56"
 }
