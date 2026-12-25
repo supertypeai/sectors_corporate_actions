@@ -68556,3 +68556,11 @@
 2026-12-24 16:41:53 [INFO] - Data to upsert: ANDA.JK | date: 2026-12-15
 2026-12-24 16:41:53 [INFO] - Successfully upserted 2 data to database
 2026-12-24 16:41:54 [INFO] - idx_warrant: 2 rows in 1-month window (trading_period_start >= 2026-11-24), 0 stale (missing from recent scrape)
+2026-12-25 16:43:58 [INFO] - Init Global Variable
+2026-12-25 16:43:59 [INFO] - Start scraping warrant for cutoff date: 2026-11-25
+2026-12-25 16:44:00 [WARNING] - Skipping 'WANG' - Not found in idx_company_profile table!
+2026-12-25 16:44:00 [INFO] - [WARRANT SCRAPER] Scraping completed. Total records collected: 2
+2026-12-25 16:44:00 [INFO] - Data to upsert: IRSX.JK | date: 2027-01-11
+2026-12-25 16:44:00 [INFO] - Data to upsert: ANDA.JK | date: 2026-12-15
+2026-12-25 16:44:00 [INFO] - Successfully upserted 2 data to database
+2026-12-25 16:44:01 [INFO] - idx_warrant: 2 rows in 1-month window (trading_period_start >= 2026-11-25), 0 stale (missing from recent scrape)
